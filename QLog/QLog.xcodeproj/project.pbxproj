@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1272027825C31FB600B54615 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 1272027725C31FB600B54615 /* ZIPFoundation */; };
+		3BE7669628DCAB4F00C71020 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 3BE7669528DCAB4F00C71020 /* ZIPFoundation */; };
 		98C441B8DCC375B975F387B8 /* LogsTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98C446ACEEDEEDE9E3462BC5 /* LogsTableViewController.swift */; };
 		98C446E935CBEF5765F7007D /* TableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98C44C21EF09382A628C868A /* TableViewCell.swift */; };
 		98C447E6D0BD8EDF28AAE684 /* AppsTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98C44FECC530031877EC625A /* AppsTableViewController.swift */; };
@@ -42,6 +42,8 @@
 /* Begin PBXFileReference section */
 		12D60FEA25C1878500A11611 /* SPMLibraries.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SPMLibraries.h; sourceTree = "<group>"; };
 		12D60FEB25C1878500A11611 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3BE7668B28DCA9B800C71020 /* Cuckoo.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = Cuckoo.xcframework; path = ../Carthage/Build/Cuckoo.xcframework; sourceTree = "<group>"; };
+		3BE7668C28DCA9B800C71020 /* ZIPFoundation.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = ZIPFoundation.xcframework; path = ../Carthage/Build/ZIPFoundation.xcframework; sourceTree = "<group>"; };
 		98C441B8059A4FD38B6B3A3B /* LiveLogViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LiveLogViewController.swift; sourceTree = "<group>"; };
 		98C446ACEEDEEDE9E3462BC5 /* LogsTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LogsTableViewController.swift; sourceTree = "<group>"; };
 		98C446DD725BF0CE15FBEA6D /* TableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TableViewCell.xib; sourceTree = "<group>"; };
@@ -81,7 +83,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1272027825C31FB600B54615 /* ZIPFoundation in Frameworks */,
+				3BE7669628DCAB4F00C71020 /* ZIPFoundation in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -152,6 +154,8 @@
 		9F6B95FE228F4E90006433F0 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				3BE7668B28DCA9B800C71020 /* Cuckoo.xcframework */,
+				3BE7668C28DCA9B800C71020 /* ZIPFoundation.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -294,7 +298,7 @@
 			);
 			name = QLog;
 			packageProductDependencies = (
-				1272027725C31FB600B54615 /* ZIPFoundation */,
+				3BE7669528DCAB4F00C71020 /* ZIPFoundation */,
 			);
 			productName = QLog;
 			productReference = 9FE859FB1EFAA73600560920 /* QLog.framework */;
@@ -327,7 +331,7 @@
 			);
 			mainGroup = 9FE859F11EFAA73600560920;
 			packageReferences = (
-				1272027625C31FB600B54615 /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+				3BE7669428DCAB4F00C71020 /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
 			);
 			productRefGroup = 9FE859FC1EFAA73600560920 /* Products */;
 			projectDirPath = "";
@@ -533,13 +537,13 @@
 		9FE85A101EFAA73700560920 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = NO;
 				CLANG_ENABLE_MODULES = YES;
 				DEFINES_MODULE = YES;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_BITCODE = YES;
+				ENABLE_BITCODE = NO;
 				FRAMEWORK_SEARCH_PATHS = "$(DEVELOPER_FRAMEWORKS_DIR)/**";
 				INFOPLIST_FILE = QLog/Info.plist;
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
@@ -566,13 +570,13 @@
 		9FE85A111EFAA73700560920 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = NO;
 				CLANG_ENABLE_MODULES = YES;
 				DEFINES_MODULE = YES;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_BITCODE = YES;
+				ENABLE_BITCODE = NO;
 				FRAMEWORK_SEARCH_PATHS = "$(DEVELOPER_FRAMEWORKS_DIR)/**";
 				INFOPLIST_FILE = QLog/Info.plist;
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
@@ -619,20 +623,20 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		1272027625C31FB600B54615 /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
+		3BE7669428DCAB4F00C71020 /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/weichsel/ZIPFoundation";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.9.11;
+				minimumVersion = 0.9.9;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		1272027725C31FB600B54615 /* ZIPFoundation */ = {
+		3BE7669528DCAB4F00C71020 /* ZIPFoundation */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 1272027625C31FB600B54615 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			package = 3BE7669428DCAB4F00C71020 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
 			productName = ZIPFoundation;
 		};
 /* End XCSwiftPackageProductDependency section */

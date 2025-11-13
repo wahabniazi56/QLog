@@ -22,7 +22,7 @@ class FrameworkCoordinator: RootViewCoordinator {
 
     private lazy var tabbarController: UITabBarController = {
         let tabBarController = UITabBarController()
-        tabbarController.isModalInPresentation = true
+        tabBarController.isModalInPresentation = true
         return tabBarController
     }()
 
